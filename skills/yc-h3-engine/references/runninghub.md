@@ -2,8 +2,8 @@
 
 ## 1. 必备配置（`.env`）
 
-- `RUNNINGHUB_API_KEY`：RunningHub 开放平台 API Key。
-- `RUNNINGHUB_WORKFLOW_ID`：用户自己在网页端打开 [YZ金鱼原帖](https://www.runninghub.cn/post/2109907990638850050) 并**成功运行一次（Plus 48GB）**后获取的工作流 ID。
+- `RUNNINGHUB_API_KEY`：RunningHub **消费级-会员** API Key（直达入口：[https://www.runninghub.cn/call-api/bill-task?tab=keys&type=consumer](https://www.runninghub.cn/call-api/bill-task?tab=keys&type=consumer)）。**务必提醒用户核对左侧选中的是「消费级-会员」，切勿错选排在第一项的「企业级-共享」**（会员积分只能通过消费级-会员密钥调工作流，用错企业级密钥会导致持续调用失败）。
+- `RUNNINGHUB_WORKFLOW_ID`：用户自己在网页端打开 [YZ金鱼原帖](https://www.runninghub.cn/post/2109907990638850050) 后，不用改节点，选 **Plus 48GB** 机型用默认示例**成功运行一次**后从地址栏获取的纯数字工作流 ID。
   - 若文戏与武打使用不同副本，可分别配置 `RUNNINGHUB_WORKFLOW_ID_HYBRID` 与 `RUNNINGHUB_WORKFLOW_ID_COMBAT`。
 - 可选：`RUNNINGHUB_CNY_PER_POINT`（单积分人民币折算价，仅影响新预检与新入账流水）、`YC_H3_RUNNINGHUB_MAX_CONCURRENCY`（本地并发槽位）。
 

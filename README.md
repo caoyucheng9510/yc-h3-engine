@@ -156,9 +156,9 @@ RunningHub 有个硬要求：**你得先在网页端把工作流保存到自己�
      - 如果喂参考视频 `<Video 1>`，或者算上日常抽卡返工，实际能落地的成片时长会比这个少一些。
 3. **网页端先跑通一次，拿到 `workflowId`**：
    - 打开金鱼大佬的工作流页面：[YZ金鱼-MiniMax H3 终极篇-文武双全](https://www.runninghub.cn/post/2109907990638850050)，点**运行工作流**。
-   - 选 **Plus 48GB** 机型跑通一次；跑完后直接从**浏览器地址栏 URL 里的那串纯数字**（或画布里的 API 面板）复制出你的专属 `workflowId`。
-4. **创建 API Key**：
-   - 打开 [https://www.runninghub.cn/call-api](https://www.runninghub.cn/call-api)，新建一个密钥复制下来就行（接口细节可以看 [RunningHub API 文档](https://www.runninghub.cn/runninghub-api-doc-cn/)）。
+   - 不用改节点也不用重新传图，选 **Plus 48GB** 机型直接用默认示例跑通一次；跑完后从**浏览器地址栏 URL 里的那串纯数字**（或画布里的 API 面板）复制出你的专属 `workflowId`。
+4. **获取「消费级-会员」API Key（注意别选错企业级）**：
+   - 直接打开消费级密钥页：[https://www.runninghub.cn/call-api/bill-task?tab=keys&type=consumer](https://www.runninghub.cn/call-api/bill-task?tab=keys&type=consumer)，确认左侧选中的是 **「消费级-会员」**（**不要用默认排在第一项的「企业级-共享」密钥**，消费级会员积分只能用消费级-会员密钥调用工作流，建错会导致接口持续失败；接口细节见 [RunningHub API 文档](https://www.runninghub.cn/runninghub-api-doc-cn/)）。
 5. **写进 `.env`**：
    - 把拿到的 Key 和工作流 ID 填进 `~/.yc-h3-engine/.env` 的 `RUNNINGHUB_API_KEY` 和 `RUNNINGHUB_WORKFLOW_ID`（如果你文戏、武打分别存了两个副本，也可以拆成 `RUNNINGHUB_WORKFLOW_ID_HYBRID` 和 `RUNNINGHUB_WORKFLOW_ID_COMBAT`）。
 
