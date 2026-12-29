@@ -211,6 +211,8 @@ def prepare_payload(plan, record, key, *, base=None):
                     raw, suffix = target.read_bytes(), ".mp4"
             name = http.uploaded(provider, key, f"{slot_name}{i}{suffix}", raw, slot_name[:-1])
             names[slot_name].append(name)
+    if provider == "runninghub":
+        return PROVIDERS[provider].payload(plan, names)
     return PROVIDERS[provider].payload(plan, names, record["submission_id"])
 
 
