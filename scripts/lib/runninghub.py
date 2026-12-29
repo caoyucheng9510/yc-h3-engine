@@ -210,7 +210,7 @@ def prepare(cfg, spec, args, p):
             p["estimated_cny"] = round(p["estimated_points"] * float(rate), 8)
 
 
-def payload(plan, names, submission_id):
+def payload(plan, names):
     seed = plan["quote"]["seed"]
     if seed == -1:
         seed = secrets.randbelow(2**31 - 1) + 1

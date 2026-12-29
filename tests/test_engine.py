@@ -285,7 +285,7 @@ class Offline(unittest.TestCase):
                                                      seconds=5, aspect="16:9", seed=123, mystic_strength=.9)
             self.assertEqual(graph["400"]["inputs"]["strength_model"], .9)
             plan = batch.prepare(self.cfg, {"out": self.out_rel, "prompt": TEXT, "workflow": name}, "runninghub")
-            body = runninghub.payload(plan, {"images": [], "audios": [], "videos": []}, "sub-1")
+            body = runninghub.payload(plan, {"images": [], "audios": [], "videos": []})
             self.assertEqual(body["workflowId"], "2109907990638850050")
         for unsupported in ("RUNNINGHUB_WORKFLOW_ID", "RUNNINGHUB_WORKFLOW_ID_HYBRID",
                             "RUNNINGHUB_WORKFLOW_ID_COMBAT"):
