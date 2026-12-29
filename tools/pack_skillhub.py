@@ -16,7 +16,6 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OVERLAY = ROOT / ".skillhub-overlay"
 BASE_TOP = ("SKILL.md", "LICENSE", "THIRD_PARTY_NOTICES.md")
 SKILLHUB_TOP = ("SKILL.md", "manifest.json", "LICENSE", "THIRD_PARTY_NOTICES.md")
-TOP = SKILLHUB_TOP
 LIMIT = 20971520
 MAX_FILES = 200
 
